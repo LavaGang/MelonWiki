@@ -3,7 +3,7 @@
 Xref Scanning stands for Cross Reference Scanning. It is a technology that is almost integral to modding, especially for obfuscated and Il2Cpp games.
 
 Normally while modding, modders would have to hope that an obfuscated method name does not change between updates.
-Xref Scanning omits this completely allowing modders to futureproof their mods and not have them break every udpate.
+Xref Scanning omits this completely allowing modders to futureproof their mods and not have them break every update.
 It basically allows modders to get strings and methods used in a scanned method and also methods that use that scanned method.
 They can then use this information to identify a method without using its name. 
 Since the information Xref Scans gather is much more static than method names, mods can be more easily futureproofed.
